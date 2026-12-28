@@ -1,0 +1,17 @@
+{
+  "name": "starknet-message-audit",
+  "description": "Read-only Ethereum to Starknet message outcome reconciliation",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "replay": "node cli.mjs --examples"
+  },
+  "dependencies": {
+    "@noble/hashes": "2.0.1"
+  }
+}
